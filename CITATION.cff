@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-4-Kids, please cite it as below."
+type: software
+title: MuseAi-4-Kids
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Muse 4 Kids - a static site prototype with a parent/guardian age gate, animated ticker, community section, and payment pages, ready for GitHub Pages or Cloudflare Pages."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-4-Kids"
+url: "https://museaibot.github.io/MuseAi-4-Kids/"
+license: MIT
+keywords:
+  - education
+  - family
+  - fedpromptly
+  - html
+  - kids
+  - muse-ai
+  - museai
+  - museaiagent
