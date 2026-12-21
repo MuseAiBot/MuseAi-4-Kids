@@ -14,7 +14,7 @@
     <div class="age-card">
       <p class="eyebrow">Muse 4 Kids</p>
       <h1 id="age-title">Parent or guardian check</h1>
-  <img src="assets/hero.svg" alt="MuseAi-4-Kids hero image" style="width:100%;border-radius:10px;margin:12px 0;">
+
       <p>This site includes subscription and support options intended for a parent or guardian. Please confirm that you are 18 or older before continuing.</p>
       <div class="age-actions">
         <button class="button button-primary" id="age-confirm">I’m 18 or older</button>
@@ -64,7 +64,7 @@
     <section class="section-shell payment-section" id="support">
       <div class="section-heading"><p class="eyebrow">Parent / guardian checkout</p><h2>Choose a way to support the next step.</h2><p>Payment controls remain behind the age gate. Replace or remove provider cards after final billing approval.</p></div>
       <div class="payment-grid">
-        <article class="payment-card"><h3>Family chat subscription</h3><p>PayPal subscription checkout.</p><div id="paypal-button-container-P-4FD24238VX4902214NK2XP2Y"></div><script src="https://www.paypal.com/sdk/js?client-id=BAA_ndqaWMyQwTnDZ0LXwLQ22jdJo9uxkeXYqmBbF-hD41HMiZ83mvOcx1Kti0b6ZfXfje7Q1ievNaS8Ok&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script><script>paypal.Buttons({style:{shape:'rect',color:'gold',layout:'vertical',label:'subscribe'},createSubscription:function(data,actions){return actions.subscription.create({plan_id:'P-4FD24238VX4902214NK2XP2Y',quantity:1});},onApprove:function(data){window.location.href='./payment-success.html?provider=paypal&subscription='+encodeURIComponent(data.subscriptionID);},onError:function(){window.location.href='./payment-cancelled.html?provider=paypal';}}).render('#paypal-button-container-P-4FD24238VX4902214NK2XP2Y');</script></article>
+        <article class="payment-card"><h3>Family chat subscription</h3><p>PayPal subscription checkout.</p><script src="https://www.paypal.com/sdk/js?client-id=BAA_ndqaWMyQwTnDZ0LXwLQ22jdJo9uxkeXYqmBbF-hD41HMiZ83mvOcx1Kti0b6ZfXfje7Q1ievNaS8Ok&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script><script>paypal.Buttons({style:{shape:'rect',color:'gold',layout:'vertical',label:'subscribe'},createSubscription:function(data,actions){return actions.subscription.create({plan_id:'P-4FD24238VX4902214NK2XP2Y',quantity:1});},onApprove:function(data){window.location.href='./payment-success.html?provider=paypal&subscription='+encodeURIComponent(data.subscriptionID);},onError:function(){window.location.href='./payment-cancelled.html?provider=paypal';}}).render('#paypal-button-container-P-4FD24238VX4902214NK2XP2Y');</script></article>
         <article class="payment-card"><h3>Card checkout</h3><p>Stripe buy button supplied for Fedpromptly.</p><script async src="https://js.stripe.com/v3/buy-button.js"></script><stripe-buy-button buy-button-id="buy_btn_1UJKaaJaRf233kfWKZ81fcIe" publishable-key="pk_live_51UIdAGJaRf233kfWlFacR31IYVGdjCVAttNFzIgQGXQzrUdc894iJcBqamRZNwF11z2AN5kvjyzitor462f2egVI00UmKj0sd8"></stripe-buy-button></article>
         <article class="payment-card"><h3>Other support options</h3><p>These links open an HTML destination and are not part of the Muse 4 Kids launch promise.</p><a class="button button-outline" href="./support.html#other-options">View support options</a></article>
       </div>
