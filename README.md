@@ -2,7 +2,7 @@
 
 # MuseAi-4-Kids
 
-![MuseAi-4-Kids](assets/hero.svg)
+
 > Muse 4 Kids - a static site prototype with a parent/guardian age gate, animated ticker, community section, and payment pages, ready for GitHub Pages or Cloudflare Pages.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
